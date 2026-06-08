@@ -1,0 +1,158 @@
+html, body {
+    cursor: url('cur1081.cur'), auto;
+    min-height: 100vh;
+    overflow-y: auto;
+}
+
+body {
+    background-image: url('fondo.JPG');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+body.paginas {
+    background-image: url('background2.JPG');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+marquee {
+    background-color: black;
+}
+
+@font-face {
+    font-family: "Futuristic Armour";
+    src: url("Futuristic Armour.otf");
+}
+
+@font-face {
+    font-family: "neuropol x free";
+    src: url("neuropol x free.ttf");
+}
+
+@keyframes flotar {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+.titulo {
+    color: #8eff0f;
+    font-family: "Futuristic Armour";
+    text-align: center;
+}
+
+.texto {
+    color: white;
+    font-family: "neuropol x free";
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+ol.texto li {
+    color: white;
+    font-family: "neuropol x free";
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.caja{
+    background:black;
+    border:2px solid white;
+    padding:10px;
+    animation: flotar 3s ease-in-out infinite;
+}
+
+#caja-video {
+  height: 300px; 
+  background-color:black;
+  border:2px solid white;
+padding:10px;
+ animation: flotar 3s ease-in-out infinite;
+}
+
+#caja-contact {
+  height: 400px; 
+  background-color:black;
+  border:2px solid white;
+padding:10px;
+animation: flotar 3s ease-in-out infinite;
+}
+
+#caja-index {
+  height: 430px; 
+  background-color:black;
+  border:2px solid white;
+padding:10px;
+}
+
+#caja-contact2 {
+  height: 1250px; 
+  background-color:black;
+  border:2px solid white;
+padding:10px;
+animation: flotar 3s ease-in-out infinite;
+}
+
+#caja-contact4 {
+  height: 650px; 
+  background-color:black;
+  border:2px solid white;
+padding:10px;
+animation: flotar 3s ease-in-out infinite;
+}
+
+#caja-titulo3{
+    background:black;
+    border:2px solid white;
+    padding:15px;
+    color:#8eff0f;
+    text-align:center;
+    animation: flotar 3s ease-in-out infinite;
+}
+
+#caja-perfil3{
+    background:black;
+    border:2px solid white;
+    padding:15px;
+    color:white;
+    animation: flotar 3s ease-in-out infinite;
+}
+
+#caja-video3{
+    height:400px ;
+    background:black;
+    border:2px solid white;
+    padding:15px;
+    color:white;
+    animation: flotar 3s ease-in-out infinite;
+}
+
+#caja-video4{
+    height:500px ;
+    background:black;
+    border:2px solid white;
+    padding:15px;
+    color:white;
+    animation: flotar 3s ease-in-out infinite;
+}
+
+#caja-video5{
+    height:530px ;
+    background:black;
+    border:2px solid white;
+    padding:15px;
+    color:white;
+    animation: flotar 3s ease-in-out infinite;
+}
+
+#caja-video6{
+    height:1200px ;
+    background:black;
+    border:2px solid white;
+    padding:15px;
+    color:white;
+    animation: flotar 3s ease-in-out infinite;
+}
